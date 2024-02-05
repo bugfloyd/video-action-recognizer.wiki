@@ -1,16 +1,12 @@
-# API Documentation
-
 ## Authorization
 All endpoints require OAuth 2.0 authorization.
 
-## Endpoints
+## Users
 
-### Users
-
-#### Get Users
+### Get Users
 - **GET** `https://{{api_gateway_id}}.execute-api.{{region}}.amazonaws.com/{{stage_name}}/users`
 
-#### Create User
+### Create User
 - **POST** `https://{{api_gateway_id}}.execute-api.{{region}}.amazonaws.com/{{stage_name}}/users`
   - **Body** - raw (json)
     ```json
@@ -21,20 +17,20 @@ All endpoints require OAuth 2.0 authorization.
     }
     ```
 
-#### Get User
+### Get User
 - **GET** `https://{{api_gateway_id}}.execute-api.{{region}}.amazonaws.com/{{stage_name}}/users/:user_id`
   - **Path Variables**
     - `user_id`
 
-#### Update User
+### Update User
 - **PATCH** `https://{{api_gateway_id}}.execute-api.{{region}}.amazonaws.com/{{stage_name}}/users/:user_id`
   - **Path Variables**
     - `user_id`
 
-#### Delete User
+### Delete User
 - **DELETE** `https://{{api_gateway_id}}.execute-api.{{region}}.amazonaws.com/{{stage_name}}/users/:user_id`
   - **Path Variables**
     - `user_id`
 
-#### Get Pre-Signed Upload URL
+## Get Pre-Signed Upload URL
 - **GET** `https://{{api_gateway_id}}.execute-api.{{region}}.amazonaws.com/{{stage_name}}/request-upload`
